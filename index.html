@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Rafay Hassan - Modern Developer</title>
+        <link rel="stylesheet" href="style.css" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+        />
+    </head>
+    <body class="dark-mode">
+        <header class="header">
+            <nav class="navbar container">
+                <a href="#about" class="nav-logo">RafayHassan.</a>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#skills" class="nav-link">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle-btn">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </nav>
+        </header>
+
+        <main>
+            <section id="about" class="section hero-section">
+                <div class="container hero-grid">
+                    <div class="hero-text fade-in-section">
+                        <span class="intro-subheading"
+                            >Product Designer & Developer</span
+                        >
+                        <h1>I build modern web experiences.</h1>
+                        <p>
+                            A brief introduction about yourself. I am passionate
+                            about minimalist design and clean, efficient code.
+                        </p>
+                        <a href="#contact" class="link-with-arrow"
+                            >Let's talk</a
+                        >
+                    </div>
+                    <div class="hero-image-container fade-in-section">
+                        <img
+                            src="https://placehold.co/400"
+                            alt="Profile"
+                            class="profile-image"
+                        />
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills" class="section">
+                <div class="container">
+                    <h2 class="section-title fade-in-section">My Skills</h2>
+                    <div class="skills-grid fade-in-section">
+                        <div class="skill-card">
+                            <h3>HTML5 & CSS3</h3>
+                            <p>
+                                Semantic markup and modern, responsive layouts.
+                            </p>
+                        </div>
+                        <div class="skill-card">
+                            <h3>JavaScript (ES6+)</h3>
+                            <p>Interactive and dynamic user interfaces.</p>
+                        </div>
+                        <div class="skill-card">
+                            <h3>React / Frameworks</h3>
+                            <p>Building scalable single-page applications.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="section">
+                <div class="container">
+                    <h2 class="section-title fade-in-section">
+                        Selected Projects
+                    </h2>
+                    <div class="projects-grid fade-in-section">
+                        <a href="#" class="project-card">
+                            <img
+                                src="https://placehold.co/600x400"
+                                alt="Project 1 Screenshot"
+                            />
+                            <div class="project-info">
+                                <h3>Project Title One</h3>
+                                <span>Branding, Development</span>
+                            </div>
+                        </a>
+                        <a href="#" class="project-card">
+                            <img
+                                src="https://placehold.co/600x400"
+                                alt="Project 2 Screenshot"
+                            />
+                            <div class="project-info">
+                                <h3>Project Title Two</h3>
+                                <span>Web Design</span>
+                            </div>
+                        </a>
+                        <a href="#" class="project-card">
+                            <img
+                                src="https://placehold.co/600x400"
+                                alt="Project 3 Screenshot"
+                            />
+                            <div class="project-info">
+                                <h3>Project Title Three</h3>
+                                <span>Full Stack App</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="section">
+                <div class="container contact-grid">
+                    <div class="contact-text fade-in-section">
+                        <h2 class="section-title left-align">Got a project?</h2>
+                        <p>
+                            Let's talk. Send me a message and I'll get back to
+                            you as soon as possible.
+                        </p>
+                    </div>
+                    <form class="contact-form fade-in-section">
+                        <div class="form-group">
+                            <label for="name">What's your name?</label>
+                            <input type="text" id="name" name="name" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">What's your email?</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                required
+                            />
+                        </div>
+                        <div class="form-group">
+                            <label for="message"
+                                >Tell me about your project</label
+                            >
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="3"
+                                required
+                            ></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 Rafay Hassan. All rights reserved.</p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
